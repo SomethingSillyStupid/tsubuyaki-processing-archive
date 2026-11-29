@@ -1,0 +1,15 @@
+f=0
+draw=_=>{
+ f++||createCanvas(W=500,W)
+ b=blendMode
+ b(BLEND)
+ background(0)
+ b(DIFFERENCE)
+ stroke(W)
+ noFill()
+ for(x=-f%25-25;x<W;x+=25){
+ for(y=-f%25-25;y<W;y+=25){
+ strokeWeight(20*noise(x+f/.99,y+f/.99))
+  rect(x,y,50)
+ }}
+}
