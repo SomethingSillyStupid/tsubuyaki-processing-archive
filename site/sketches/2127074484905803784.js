@@ -1,0 +1,2 @@
+a=(m,d=mag(k=7*cos(i*5)*sin(i*3),e=cos(i*3)*cos(i*5)*7)/9+1-sin(t+m)/3)=>point(99*sin(c=d/32-t/36+m)+k*(p=d-d/2*sin(d*d-t-m))+200,99*sin(c*6)*cos(c*2)+e*p+200)
+t=0,draw=$=>{t||createCanvas(w=400,w);background(9).stroke(w,66);for(t+=PI/20,i=1e4;i--;)a(i%16)}//#つぶやきProcessing
