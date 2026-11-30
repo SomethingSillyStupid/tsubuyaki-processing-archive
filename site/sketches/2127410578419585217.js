@@ -1,0 +1,12 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  noFill()
+  for(r=0;r<600;r+=40){
+  for(c=0;c<TAU;c+=PI/9){
+    d=3*abs(sin(f/90+r))
+    arc(250+r*cos(c),250+r*sin(c),r,r,c-d,c+d)
+  }}
+}
