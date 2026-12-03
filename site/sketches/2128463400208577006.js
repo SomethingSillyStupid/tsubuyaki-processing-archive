@@ -1,0 +1,10 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)+background(0)
+  noStroke()
+  for(x=0;x<W;x+=2){
+    c=(f+9e3)*noise(x)*3%600-50
+    fill(p=x%4<1?0:W)
+    circle(x+c*(noise(x,9)-.5)/3,c,15-p/60)
+  }
+}
