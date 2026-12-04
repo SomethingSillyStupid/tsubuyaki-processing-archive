@@ -2260,6 +2260,17 @@
     "reason": "ambiguous-language",
     "error": "Expected exactly one runtime to succeed; got 0",
     "retryable": false,
-    "checked_at": "2026-12-04T10:16:48Z"
+    "checked_at": "2026-12-04T20:48:07Z"
+  },
+  {
+    "id": "2128944138951241970",
+    "tweet_url": "https://x.com/GPT2QAI/status/2128944138951241970",
+    "classification_attempts": [
+      "processing"
+    ],
+    "reason": "runtime-error",
+    "error": "push is not defined",
+    "retryable": false,
+    "checked_at": "2026-12-04T20:48:07Z"
   }
 ]

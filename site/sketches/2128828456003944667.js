@@ -1,0 +1,1 @@
+let i,A,B,F,S=255;setup=_=>{createCanvas(S*4,S*4);noStroke()};draw=_=>{background("#85CED150");F=frameCount*.05;for(i=0;i<99;i+=.02){fill(S,20);A=((sin(i+F)+cos(i*2+F)+2)*S)/2.1;B=i/8+(cos(i*4)-sin(i*5+F))/9;circle(A*cos(B)+S*2,A*sin(B)+S*2,40*cos(i*3))}}
