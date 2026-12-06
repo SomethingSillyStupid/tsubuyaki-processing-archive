@@ -1,0 +1,2 @@
+t=0,a=9,b=28,c=2,d=1e-3
+draw=_=>{t++||createCanvas(w=400,w);background(9).stroke(w,66);for(x=y=z=6,i=4e4;i--;point(x*(sin(t*PI/60-x*x/139+z/39+i%2*5.8)+1.2)*3.7+200,200+sin(t*PI/60)*z/4+(79-z*5)*(-1)**i))[x,y,z]=[x+a*(y-x)*d,y+(x*(b-z)-y)*d,z+(x*y-c*z)*d]}//#つぶやきProcessing
