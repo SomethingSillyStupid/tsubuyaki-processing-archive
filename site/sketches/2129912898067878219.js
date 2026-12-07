@@ -1,0 +1,12 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  strokeWeight(3)
+  for(x=-99;x<600;x+=3){
+  for(n=0;n<99;n+=5){
+    c=n*cos(f/40+x)/2
+    line(x+c,y=(f*3+9e3)*noise(x)%700-99+n,x+c,y+5)
+  }}
+}
