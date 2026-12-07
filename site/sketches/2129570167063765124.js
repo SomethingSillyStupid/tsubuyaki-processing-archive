@@ -1,0 +1,11 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)+background(0)
+  noStroke()
+  for(n=0;n<60;n+=3){
+    fill(n*8%255)
+    r=300*sin(n+f/40)
+    s=3+abs(r)/9
+    rect(250+r*cos(I=(n+f)/47)-s,250+r*sin(I)-s,s*2)
+  }
+}
