@@ -1,0 +1,13 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)+background(0)
+  noStroke()
+  for(n=0;n<30;n++){
+   fill(n%4?0:W)
+   r=250*noise(n+f/40)
+   i=f/30
+   circle(x=250+r*cos(i),y=250+r*sin(i),90)
+   fill(n%4?W:0)
+   circle(x,y,80)
+  }
+}
