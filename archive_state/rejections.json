@@ -2271,7 +2271,7 @@
     "reason": "runtime-error",
     "error": "push is not defined",
     "retryable": false,
-    "checked_at": "2026-12-10T02:59:42Z"
+    "checked_at": "2026-12-11T10:14:34Z"
   },
   {
     "id": "2129543045549113677",
@@ -2282,6 +2282,17 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier '#p5js'",
     "retryable": false,
-    "checked_at": "2026-12-10T02:59:42Z"
+    "checked_at": "2026-12-11T10:14:34Z"
+  },
+  {
+    "id": "2131014418515542520",
+    "tweet_url": "https://x.com/hisadan/status/2131014418515542520",
+    "classification_attempts": [
+      "processing"
+    ],
+    "reason": "runtime-error",
+    "error": "push is not defined",
+    "retryable": false,
+    "checked_at": "2026-12-11T10:14:34Z"
   }
 ]
