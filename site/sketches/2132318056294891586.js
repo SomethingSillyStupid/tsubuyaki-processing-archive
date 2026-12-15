@@ -1,0 +1,9 @@
+f=0
+draw=_=>{f++||createCanvas(W=500,W)
+background(0)
+colorMode(HSB,1)
+strokeWeight(3)
+for(x=0;x<=W;x+=9){for(y=-x/2;y<=W;y+=9){
+q=$=>3*noise((x+$)/200,(y+$)/200)
+stroke(q(f)-1,1,1,.7)
+line(x,y,x+50*cos(3*q(0)),y+50*sin(3*q(0)))}}}

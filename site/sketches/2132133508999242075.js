@@ -1,0 +1,11 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  noFill()
+  strokeWeight(9)
+  for(r=0;r<W;r+=2){
+    stroke(r%4<2?0:W)
+    arc(W*noise(r),W*noise(r,9),250,250,c=f*noise(r)/30,c+PI/2)
+  }
+}

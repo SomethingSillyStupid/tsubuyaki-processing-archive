@@ -1,0 +1,10 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  noStroke()
+  for(z=0;z<30;z++){
+  for(n=0;n<99;n++){
+    circle(x=(f*3+n)*noise(z)%600-50,W-(W-x)*noise(z,9)*abs(sin(x/60+z))*3,9)
+  }}
+}

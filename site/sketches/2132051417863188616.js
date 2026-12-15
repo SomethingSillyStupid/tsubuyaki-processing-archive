@@ -1,0 +1,1 @@
+t=0,draw=o=>{for(t||(createCanvas(W=720,W,WEBGL),noStroke(H=W/2),fill(255,196)),background(0),i=-PI;i<=PI;i+=.01*PI){x=sin(t+cos(i));for(var r=-1;r<=1;r+=.02){push(),rotate(r);var a=cos(t)+cos(i+r);circle(x*H,a*H,2),pop()}}t+=.01}// #つぶやきProcessing #CreativeCoding
