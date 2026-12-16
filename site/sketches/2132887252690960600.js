@@ -1,0 +1,13 @@
+setup=_=>{
+createCanvas(400,400);
+l=0.6283144;
+k=0.0001579084;
+a=c=50;b=d=e=g=0;
+f=l*3;h=l*2;
+background(255);fill(0);
+noStroke();u=0;
+draw=()=>{
+if(u++<500){
+a+=(b+=-a*9*k);c+=(d+=-c*4*k);
+e+=(f+=-e*9*k);g+=(h+=-g*4*k);
+circle(200+2*a-g,200-2*e+c,4);}}}
