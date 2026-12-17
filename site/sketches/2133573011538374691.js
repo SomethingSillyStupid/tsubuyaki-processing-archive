@@ -1,0 +1,1 @@
+f=0;g="#つぶやきProcessing!";function draw(){if(!f++){c=500;r=random;a=r(TAU);o=cos(a); s=sin(a);createCanvas(c,c)}randomSeed(g);background(0);stroke(c); for(n=c;n--;){j=(f/c*r([1,2,4,8])+r(2))%2-1;h=r(-1,1);x=c/2+c*(s*h+o*j); y=c/2+c*(s*j-o*h);l=r(2,30);line(x,y,x+l*o,y+l*s)}}
