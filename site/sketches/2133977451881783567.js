@@ -1,0 +1,14 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  for(c=0;c<40;c++){
+  beginShape()
+    t=c*9
+  for(y=0;y<W-c*9;y+=3){
+    vertex(250+t*sin(f/30+c)*sin(y/300),y)
+  }
+  endShape(CLOSE)
+  }
+}
