@@ -1,0 +1,14 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  noFill()
+  strokeWeight(3)
+  for(x=0;x<W;x+=99){
+  for(y=-x/2%99;y<W;y+=99){
+  for(c=0;c<5;c++){
+    k=(c+f+x+y)/5%99
+    circle(x,y,max(0,k*k+c*10-50))
+  }}}
+}
