@@ -1,0 +1,16 @@
+setup=_=>{
+createCanvas(w=400,w);
+a=800;
+v=x=>a*min(fract(x/a),fract(-x/a));
+r=0;
+draw=_=>{
+(b=blendMode)(MULTIPLY);
+background(150,170,240);
+b(BLEND);
+noStroke();
+fill(w);
+for(k=0;k<w;k++){
+t=TAU*k/w;
+circle(v(200+r*cos(t)),v(200+r*sin(t)),3);}
+r+=2;
+}}
