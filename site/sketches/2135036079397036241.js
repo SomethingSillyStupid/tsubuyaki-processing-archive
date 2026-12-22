@@ -1,0 +1,12 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  noStroke()
+  for(x=0;x<600;x+=50){
+  for(y=0;y<600;y+=50){
+    c=(noise(x,y)*32|4)%4
+    d=7.25*sin(f/30+x/30+y/30)
+    rect(x+d*(c<2?0:(c-.5)*2),y+d*(c<2?(c-2.5)*2:0),50)
+  }}
+}

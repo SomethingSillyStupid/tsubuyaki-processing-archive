@@ -1,0 +1,12 @@
+setup=_=>{
+createCanvas(w=400,w);a=800;
+v=x=>abs(x-round(x/a)*a);
+r=0;
+draw=_=>{
+(b=blendMode)(ADD);
+background(50,25,10);b(BLEND);
+noStroke();fill(0);
+for(k=0;k<w;k++){
+t=TAU*k/w;s=r-(k%8)*40;
+if(s>0){circle(v(200+s*cos(t)),v(200+s*sin(t)),4);}}
+r+=2;}}
