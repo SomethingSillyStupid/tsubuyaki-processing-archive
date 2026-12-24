@@ -2306,5 +2306,16 @@
     "error": "Expected exactly one runtime to succeed; got 0",
     "retryable": false,
     "checked_at": "2026-12-18T05:18:54Z"
+  },
+  {
+    "id": "2135712464541237601",
+    "tweet_url": "https://x.com/TakagiHitoshi/status/2135712464541237601",
+    "classification_attempts": [
+      "p5js"
+    ],
+    "reason": "runtime-error",
+    "error": "Unexpected identifier 'https'",
+    "retryable": false,
+    "checked_at": "2026-12-24T00:20:24Z"
   }
 ]
