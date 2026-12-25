@@ -1,0 +1,1 @@
+float t,i,r,q,u,w=720,x,y;void setup(){size(720,720);noStroke();}void draw(){t+=.01;background(0);for(i=w;i>0;i--){r=9+5*sin(i/9+t);u=i/20+t*2;q=(1-i/w)*240;x=360+q*cos(u);y=600-i/w*480;fill(u=sin(i)>.8|y<99?255:q/u+r,q*u/r,r);rect(x,y,r,r);}rect(360,80,r,r);}

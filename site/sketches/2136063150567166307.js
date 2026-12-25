@@ -1,0 +1,11 @@
+t=0
+$=[]
+draw=_=>{t++||createCanvas(W=720,W)
+colorMode(HSB)
+B=blendMode
+B(BLEND)
+background(0,.05)
+B(ADD)
+F=a=>noise(t/W,a,t*2)*W*2-W/2
+$[T=t%W]={x:F(),y:F(9),t:PI/2,c:t%360}
+$.forEach(p=>fill(p.c,80,W,S=sin(p.t)**2/4)+circle(p.x,p.y,cos(p.t+=.02)**2*20))};
