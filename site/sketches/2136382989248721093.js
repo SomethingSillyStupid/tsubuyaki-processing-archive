@@ -1,0 +1,1 @@
+t=0;draw=$=>{t||createCanvas(w=400,w);background(9).stroke(h=w/2);for(t+=PI/w,i=979;i--;strokeWeight(sin(i+t)/.7).point(h+cos(q)*r,b?60+y/2:max(285,374-h*u)-p*w+y*.2))u=i/979,p=max(0,u-.4),q=u*w-t,r=(b=u>.9)?tan(q*2.5+t)*9:u>.4?99-p*50%5*3-p*170:9,y=sin(q)*r}//#つぶやきProcessing

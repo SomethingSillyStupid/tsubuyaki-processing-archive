@@ -2316,6 +2316,17 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier 'https'",
     "retryable": false,
-    "checked_at": "2026-12-25T05:57:42Z"
+    "checked_at": "2026-12-25T15:44:13Z"
+  },
+  {
+    "id": "2136366975937093923",
+    "tweet_url": "https://x.com/yuruyurau/status/2136366975937093923",
+    "classification_attempts": [
+      "p5js"
+    ],
+    "reason": "runtime-error",
+    "error": "Unexpected identifier '#つぶやきProcessing'",
+    "retryable": false,
+    "checked_at": "2026-12-25T15:44:13Z"
   }
 ]
