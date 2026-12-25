@@ -2316,7 +2316,7 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier 'https'",
     "retryable": false,
-    "checked_at": "2026-12-25T15:44:13Z"
+    "checked_at": "2026-12-25T21:20:31Z"
   },
   {
     "id": "2136366975937093923",
@@ -2327,6 +2327,6 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier '#つぶやきProcessing'",
     "retryable": false,
-    "checked_at": "2026-12-25T15:44:13Z"
+    "checked_at": "2026-12-25T21:20:31Z"
   }
 ]
