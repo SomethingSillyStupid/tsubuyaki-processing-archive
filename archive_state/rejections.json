@@ -2316,7 +2316,7 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier 'https'",
     "retryable": false,
-    "checked_at": "2026-12-25T21:20:31Z"
+    "checked_at": "2026-12-26T05:50:35Z"
   },
   {
     "id": "2136366975937093923",
@@ -2327,6 +2327,17 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier '#つぶやきProcessing'",
     "retryable": false,
-    "checked_at": "2026-12-25T21:20:31Z"
+    "checked_at": "2026-12-26T05:50:35Z"
+  },
+  {
+    "id": "2136659229574615161",
+    "tweet_url": "https://x.com/nicolasbaez/status/2136659229574615161",
+    "classification_attempts": [
+      "p5js"
+    ],
+    "reason": "invalid-source",
+    "error": "Invalid or unexpected token",
+    "retryable": false,
+    "checked_at": "2026-12-26T05:50:35Z"
   }
 ]

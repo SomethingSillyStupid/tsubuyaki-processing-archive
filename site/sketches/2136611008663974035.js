@@ -1,0 +1,9 @@
+setup=_=>{
+createCanvas(w=640,w);
+background(0);blendMode(ADD);
+k=m=>(noise(m)*2*w)%w;
+draw=_=>{
+i=w;while(i--){
+p=(r=random)(w)|0;q=r(w)|0;a=k(p);b=k(p+w);c=k(q);d=k(q+w);
+m=exp(-mag(a-c,b-d)/35);stroke((a+c)*m/30|0,(b+d)*m/30|0,m*9|0);line(a,b,c,d)}}
+}
