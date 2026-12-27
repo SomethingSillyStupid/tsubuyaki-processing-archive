@@ -1,0 +1,2 @@
+//渦 #つぶやきProcessing #p5js
+setup=_=>{createCanvas(720,720);frameRate(30)};draw=_=>{background(231,222,201);noFill();for(i=72;i--;){g=i%17<4;stroke(g?210:25,g?149:24,g?26:23);strokeWeight(g?12:4);bezier(-9,i*11,990,-80,80+i*5,890+240*sin(frameCount%300*PI/50+i/9),850,90+i*7)}}

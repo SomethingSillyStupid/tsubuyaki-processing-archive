@@ -1,0 +1,9 @@
+setup=_=>createCanvas(840,840)
+draw=(n=clear()|377)=>{t=frameCount/14
+b=n/42|0
+i=b?n%42+1:42-n
+a=.8*b
+s=sin
+fill(i%2*i*7)
+ellipse(420+i*(6*s(a)+s(i/8-t+a)),1200-(780+20*t+15*s(t))%1560+(b?8*i:70-9*i),w=10+(b?70:360+58*s(t-n/7))*s(i/14),b?w:w*.8)
+n&&draw(n-1)}
