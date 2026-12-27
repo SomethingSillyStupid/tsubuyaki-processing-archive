@@ -1,0 +1,9 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  for(n=0;n<30;n++){
+    line(0,250+250*sin(f/60+n),W,250+250*sin(f/77+n))
+  }
+}
