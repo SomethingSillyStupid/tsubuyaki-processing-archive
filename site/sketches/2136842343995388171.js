@@ -1,0 +1,14 @@
+f=0
+draw=_=>{
+f++||createCanvas(W=500,W)
+background(0)
+noStroke()
+for(x=0;x<W;x+=5){
+for(c=0;c<(C=3+7*noise(x)|0);c++){
+for(t=0;t<5;t++){
+p=(a,b)=>90*a((c+b)*TAU/C)
+m=(a)=>map(t/5,0,1,p(a,0),p(a,1))
+circle(x+m(cos),(f*3+9e3)*noise(x)%1e3-250+m(sin),10)
+}}
+}
+}
