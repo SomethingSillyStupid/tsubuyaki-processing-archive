@@ -1,0 +1,9 @@
+draw=(n=createCanvas(800,800)|2672)=>{k=15+~(n/297)
+t=frameCount/19+4*k
+b=n/33%9|0
+i=b?n%33:33-n%33
+s=sin
+p=6+s(t-n/6)
+fill(i%2*i*9)
+circle(400+210*s(t/36-3*k)+i*k*(p*s(.8*b)+s(i/5-t+b))/20,999-(k*t%411)**1.2+k*(b?i:9-i)/2,8+k*(b?.4:2)*p*s(i/11))
+n&&draw(n-1)}
