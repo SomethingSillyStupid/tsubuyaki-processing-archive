@@ -1,0 +1,12 @@
+setup=_=>{
+createCanvas(w=640,w);
+noStroke();
+colorMode(HSB,99);
+background(0);
+f=0;
+draw=_=>{
+for(i=1;i<9;i++){
+for(j=1;j<9;j++){
+fill((i+j)*7,50+20*sin(f),w);
+circle((4*i-2+cos(u=2*i*(a=f/159))+sin(v=(2*j+1)*a))*20,(4*j-2+sin(u)+cos(v))*20,2);}}
+f++;}}

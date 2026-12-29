@@ -1,0 +1,16 @@
+setup=_=>{
+a=[];f=2;t=2;
+createCanvas(w=400,w);
+for(i=0;i<100;i++){a[i]=0}
+a[0]=w;
+draw=()=>{
+background(255);
+t++;if(t==100){f++;t=f}
+if(a[t]+((t+1)%f)==0){a[t]=w}
+for(i=0;i<100;i++){
+fill(a[i]);
+textSize(18);
+text(i+1,(i%10)*40+7,(i/10|0)*40+25);
+}
+}
+}
