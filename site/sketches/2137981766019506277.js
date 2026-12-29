@@ -1,0 +1,10 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  for(i=0;i<2100;i+=3){
+    t=50*sin(i+f/30)
+line(x=250+(i%700)*cos(I=i/30),y=250+(i%700)*sin(I),x+t*cos(I+=1),y+t*sin(I))
+  }
+}

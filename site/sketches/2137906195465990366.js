@@ -1,0 +1,2 @@
+//W #つぶやきProcessing #p5js
+t=0;draw=_=>{t++||createCanvas(720,720)+frameRate(30);background(163,60,29);noStroke();for(i=25;--i;){fill(...(g=i%5)?[154,177,115]:[244,17,55]);for(a=0;a<5;a+=.01){b=a+i+t%150*PI/75;r=i*14+9*cos(5*a)+8*sin(g*b);circle(360+r*cos(b),360+r*sin(b),8)}}}
