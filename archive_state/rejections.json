@@ -2316,7 +2316,7 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier 'https'",
     "retryable": false,
-    "checked_at": "2026-12-28T19:01:26Z"
+    "checked_at": "2026-12-29T02:58:17Z"
   },
   {
     "id": "2136366975937093923",
@@ -2327,7 +2327,7 @@
     "reason": "runtime-error",
     "error": "Unexpected identifier '#つぶやきProcessing'",
     "retryable": false,
-    "checked_at": "2026-12-28T19:01:26Z"
+    "checked_at": "2026-12-29T02:58:17Z"
   },
   {
     "id": "2136659229574615161",
@@ -2338,7 +2338,7 @@
     "reason": "invalid-source",
     "error": "Invalid or unexpected token",
     "retryable": false,
-    "checked_at": "2026-12-28T19:01:26Z"
+    "checked_at": "2026-12-29T02:58:17Z"
   },
   {
     "id": "2137195322421965009",
@@ -2349,6 +2349,6 @@
     "reason": "no-render",
     "error": "Canvas remained blank",
     "retryable": false,
-    "checked_at": "2026-12-28T19:01:26Z"
+    "checked_at": "2026-12-29T02:58:17Z"
   }
 ]
