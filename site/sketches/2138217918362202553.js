@@ -1,0 +1,10 @@
+draw=(n=createCanvas(800,800)|background(0)|1781)=>{t=frameCount/126
+b=n/33%9|0
+i=n%33-33*!b
+z=(n/297|0)-t%1
+l=z+i/80
+p=3+sin(9*t-i/9)
+f=g=>400+(120*g(z+t)+!!b*i*p*g(b*4))/l
+fill(i%2&&150/l)
+l>0&&circle(f(cos),f(sin),(b?44-i:33*p*sin(.6-i/14))/l)
+n--&&draw(n)}

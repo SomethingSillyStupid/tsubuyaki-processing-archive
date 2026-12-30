@@ -1,0 +1,11 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  noFill()
+  for(x=0;x<600;x+=20){
+  for(y=-x/2;y<600;y+=20){
+    arc(x,y,30,30,c=f/30+x+y,c+1.1+sin(f/30))
+  }}
+}
