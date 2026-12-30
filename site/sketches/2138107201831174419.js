@@ -1,0 +1,2 @@
+//浸食 #つぶやきProcessing #p5js
+setup=_=>createCanvas(720,720)+frameRate(30);draw=_=>{background(163,60,29);noFill();strokeWeight(3);for(i=120;i--;){g=i%17<3;stroke(154+90*g,177-160*g,115-60*g);a=frameCount%300*PI/150+i/18;r=i%60;arc(i<60?550:170,i<60?210:530,r*16,r*12,a,a+PI)}}

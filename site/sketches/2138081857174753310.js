@@ -1,0 +1,15 @@
+setup=_=>{
+createCanvas(w=600,w);
+noStroke();
+g=[w,'#7547B3'];
+for(i=0;i<30;i++){
+for(j=0;j<21;j++){
+x=i*20;
+y=j*30-10;
+z=(i+j)%2;
+fill(g[z]);
+quad(x,y,v=x+9,k=y+10,v,h=y+40,x,b=y+30);
+quad(a=x+20,y,c=x+11,k,c,h,a,b);
+fill(g[1-z]);
+rect(v,y+10,2,30);
+}}}

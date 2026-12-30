@@ -1,0 +1,12 @@
+a=13.86;
+setup=_=>{
+createCanvas(q=640,q);
+stroke(q);
+background(51,99,46);noFill();
+translate(320,320);
+g=3;while(g--){
+for(z=-12;z<12;z++){
+y=z*3*a;
+for(x=z%2-20;x<20;x+=2){
+quad(p=x*24,y,c=p+24,d=y+a,p,y+2*a,e=p-24,d);
+line(c,d,e,d);}}rotate(TAU/3);}}
