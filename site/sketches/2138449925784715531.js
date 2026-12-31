@@ -1,0 +1,15 @@
+setup=_=>{
+createCanvas(400,400);
+background(255);
+noStroke();
+for(j=0;j<26;j++){
+for(i=0;i<26;i++){
+x=i*20-10;
+y=j*20-10;
+a=x+(j%2)*10;
+fill(0);
+quad(a,y,a+10,y,a-10,y+20,a-20,y+20);
+if(i%2){
+fill(255*(1-j%2));
+square(x-20*(j%2),y-20,20);
+}}}}

@@ -2349,6 +2349,17 @@
     "reason": "no-render",
     "error": "Canvas remained blank",
     "retryable": false,
-    "checked_at": "2026-12-30T22:06:50Z"
+    "checked_at": "2026-12-31T06:15:26Z"
+  },
+  {
+    "id": "2138447538500014346",
+    "tweet_url": "https://x.com/TakagiHitoshi/status/2138447538500014346",
+    "classification_attempts": [
+      "p5js"
+    ],
+    "reason": "runtime-error",
+    "error": "Failed to construct 'Request': Failed to parse URL from head.png",
+    "retryable": false,
+    "checked_at": "2026-12-31T06:15:26Z"
   }
 ]

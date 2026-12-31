@@ -1,0 +1,2 @@
+//初日 #つぶやきProcessing #p5js
+t=0;draw=_=>{t||(createCanvas(w=720,w),frameRate(30),noStroke());a=t++%300*PI/150;background(8,20,48);fill(230,45,25);circle(360,245,300);fill(245,195,70);for(j=42;j--;)for(x=w;x-=3;)circle(x,350+j*9+42*sin(x/73+j/6+3*a)+19*sin(x/39-j/9-4*a),3)}
