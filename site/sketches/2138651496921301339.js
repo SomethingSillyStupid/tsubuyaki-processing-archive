@@ -1,0 +1,11 @@
+f=0
+draw=_=>{
+  f++||createCanvas(W=500,W)
+  background(0)
+  stroke(W)
+  noFill()
+  for(n=1;n<W;n++){
+    R=(2+sin(f/30+n/9))*n
+    arc(250+R/2*cos(n+PI/8),250+R/2*sin(n+PI/8),R,R,n,n+PI/4)
+  }
+}

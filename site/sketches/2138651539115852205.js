@@ -1,0 +1,1 @@
+c=0,draw=_=>{c++?scale(9):createCanvas(540,540);background`#E43`;fill`#FD6`;circle(30,30,45);fill(i=60);[23,34].map(x=>rect(x,y=33-9*sin(c/15%PI),2,15));ellipse(43,y-4,7,9);noStroke`ひつじ年2026🐑 #つぶやきProcessing`;for(;i--;circle(30+i*cos(i)/5,y+k/9,7))fill(270-(k=i*sin(i)))}

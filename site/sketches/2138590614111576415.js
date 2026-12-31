@@ -1,0 +1,13 @@
+f=0
+draw=_=>{
+f++||createCanvas(W=500,W)
+background(0)
+noStroke()
+for(r=0;r<700;r++){
+circle(250+r*cos(i=r/20),400+r*sin(i),min(r,((c=99-(f+r)%99)/2)))
+for(n=0;n<50;n++){
+ R=r+50*asin(sin(c/4))
+ circle(250+R*cos(i),400+R*sin(i),c/5)
+}
+}
+}

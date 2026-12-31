@@ -2360,6 +2360,28 @@
     "reason": "runtime-error",
     "error": "Failed to construct 'Request': Failed to parse URL from head.png",
     "retryable": false,
-    "checked_at": "2026-12-31T06:15:26Z"
+    "checked_at": "2026-12-31T16:25:28Z"
+  },
+  {
+    "id": "2138585109347614903",
+    "tweet_url": "https://x.com/inaba_darkfox/status/2138585109347614903",
+    "classification_attempts": [
+      "p5js"
+    ],
+    "reason": "runtime-error",
+    "error": "splineVertex is not defined",
+    "retryable": false,
+    "checked_at": "2026-12-31T16:25:28Z"
+  },
+  {
+    "id": "2138626016327467176",
+    "tweet_url": "https://x.com/acesulfamek3249/status/2138626016327467176",
+    "classification_attempts": [
+      "p5js"
+    ],
+    "reason": "no-render",
+    "error": "Canvas remained blank",
+    "retryable": false,
+    "checked_at": "2026-12-31T16:25:28Z"
   }
 ]

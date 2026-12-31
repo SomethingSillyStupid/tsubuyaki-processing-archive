@@ -1,0 +1,1 @@
+c=0,draw=_=>{c++||createCanvas(W=600,W).background`#432`;for(k of[11,7]){for(stroke(k%7||'tan'),(S=strokeWeight)(k),x=c*7%W,y=c*c%W,j=W;j--;)point(x+=cos(a=noise(x/99,y/99,c)*9),y+=sin(a))}scale(15);stroke`#a22`;noFill`#つぶやきProcessing`;S(13);circle(20,20,47);text('🍤',13,23)}
